@@ -1,0 +1,9 @@
+{
+  "name": "smart-task-board-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  }
+}
